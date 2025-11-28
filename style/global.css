@@ -51,6 +51,7 @@ html {
     width: 100%;
     min-width: 375px;
     z-index: 90;
+    background: pink;
 }
 
 .header_content {
